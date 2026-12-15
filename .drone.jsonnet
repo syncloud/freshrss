@@ -6,7 +6,7 @@ local php = '8.3.36-fpm-bookworm';
 local python = '3.12-slim-bookworm';
 local playwright = 'v1.59.1-jammy';
 local store_publisher = 'stable-346';
-local platform = '26.12.01';
+local platform = '26.12.02';
 local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) =
